@@ -21,7 +21,6 @@ Currently, I am working with my team on our **TEKNOFEST 2027 SİHA Competition**
 
 ### 🚀 What I'm Working On
 
-* **🛩️ TEKNOFEST 2027 SİHA Competition** — Electrical & Electronics Team Member (Focusing on electrical, electronic, and embedded-system aspects).
 * **🔧 Embedded Systems & Hardware** — Designing and developing practical hardware projects.
 * **🤖 AI & Machine Learning** — Building AI-supported applications and exploring data science solutions.
 * **💻 Software Engineering** — Crafting practical software projects to strengthen technical capabilities.
