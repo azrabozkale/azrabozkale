@@ -15,10 +15,6 @@
 
 I'm a 3rd-year Computer Engineering student at **Fırat University** with a strong interest in embedded systems, hardware, artificial intelligence, and data science. 
 
-Currently, I am working with my team on our **TEKNOFEST 2027 SİHA Competition** project, where I am responsible for **Electrical & Electronics**. This experience allows me to work on real-world engineering problems while improving my skills in hardware, embedded systems, and interdisciplinary teamwork.
-
----
-
 ### 🚀 What I'm Working On
 
 * **🔧 Embedded Systems & Hardware** — Designing and developing practical hardware projects.
